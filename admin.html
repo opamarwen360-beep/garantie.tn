@@ -199,6 +199,61 @@ body>header .gtn-menu-toggle{display:none!important}
  body>header nav#gtn-mobile-menu a:hover{background:rgba(140,224,187,.12)!important;color:#8ce0bb!important}
 }
 </style>
+
+<style id="gtn-admin-premium-2026">
+:root{--gtn-ink:#14243b;--gtn-muted:#68788e;--gtn-blue:#2864dc;--gtn-blue-dark:#1949ad;--gtn-soft:#edf3ff;--gtn-line:#e5ebf4;--gtn-bg:#f4f7fc;--gtn-shadow:0 12px 34px rgba(24,48,86,.07)}
+html{scroll-behavior:smooth}
+body{background:var(--gtn-bg)!important;color:var(--gtn-ink)!important;font-family:Inter,"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif!important}
+body>header{height:76px!important;min-height:76px!important;padding:0 clamp(16px,4vw,64px)!important;background:rgba(255,255,255,.96)!important;border-bottom:1px solid var(--gtn-line)!important;box-shadow:0 4px 18px rgba(20,36,59,.045)!important;backdrop-filter:blur(14px)}
+body>header .gtn-brand img{width:auto!important;max-width:190px!important;max-height:48px!important;object-fit:contain}
+body>header .gtn-nav-new{gap:7px!important}
+body>header .gtn-nav-new a{padding:10px 13px!important;border-radius:10px!important;color:#52627a!important;font-size:13px!important;font-weight:700!important;text-decoration:none!important}
+body>header .gtn-nav-new a:hover{background:var(--gtn-soft)!important;color:var(--gtn-blue)!important}
+body>header #logout{border-radius:11px!important;min-height:42px!important;padding:0 16px!important;background:var(--gtn-ink)!important;border:1px solid var(--gtn-ink)!important;color:#fff!important;box-shadow:none!important}
+main{width:min(1280px,calc(100% - 40px))!important;max-width:1280px!important;margin:30px auto 72px!important;padding:0!important}
+main>.heading{position:relative;overflow:hidden;isolation:isolate;display:flex!important;justify-content:space-between!important;align-items:center!important;gap:20px!important;min-height:150px!important;margin:0 0 20px!important;padding:30px 34px!important;border:1px solid #203b61!important;border-radius:21px!important;background:linear-gradient(115deg,#142b4b 0%,#1c477c 58%,#2864dc 100%)!important;box-shadow:0 18px 38px rgba(24,64,128,.15)!important}
+main>.heading:after{content:"";position:absolute;z-index:-1;width:300px;height:300px;right:-70px;top:-170px;border:1px solid rgba(255,255,255,.16);border-radius:50%;box-shadow:0 0 0 34px rgba(255,255,255,.045),0 0 0 72px rgba(255,255,255,.035)}
+main>.heading h1{margin:0 0 7px!important;color:#fff!important;font-size:clamp(27px,3.3vw,35px)!important;letter-spacing:-1px!important}
+main>.heading .muted{color:#d3e1f7!important}
+main>.heading .refresh{background:#fff!important;color:#1b4eaa!important;border:0!important}
+main>.stats{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:13px!important;margin:0 0 19px!important}
+main>.stats .stat{position:relative;overflow:hidden;min-height:115px!important;padding:20px!important;border:1px solid var(--gtn-line)!important;border-radius:15px!important;background:#fff!important;box-shadow:var(--gtn-shadow)!important}
+main>.stats .stat:after{content:"";position:absolute;right:-25px;bottom:-38px;width:105px;height:105px;border-radius:50%;background:var(--gtn-soft)}
+main>.stats .stat span{position:relative;z-index:1;color:var(--gtn-muted)!important;font-size:12px!important;font-weight:700!important}
+main>.stats .stat strong{position:relative;z-index:1;display:block;margin-top:8px!important;color:var(--gtn-blue)!important;font:800 30px/1.1 Manrope,Inter,sans-serif!important}
+main>.tabs{display:flex!important;gap:7px!important;flex-wrap:wrap!important;margin:0 0 17px!important;padding:7px!important;border:1px solid var(--gtn-line)!important;border-radius:14px!important;background:#fff!important;box-shadow:0 5px 18px rgba(24,48,86,.035)!important}
+main>.tabs button{min-height:39px!important;padding:9px 13px!important;border:1px solid transparent!important;border-radius:9px!important;background:transparent!important;color:#53647b!important;font-size:12px!important;font-weight:750!important;box-shadow:none!important}
+main>.tabs button:hover{background:#f3f6fc!important;color:var(--gtn-blue)!important}
+main>.tabs button.active{background:var(--gtn-blue)!important;color:#fff!important;border-color:var(--gtn-blue)!important;box-shadow:0 5px 12px rgba(40,100,220,.16)!important}
+main>.panel{margin:0 0 18px!important;padding:24px!important;border:1px solid var(--gtn-line)!important;border-radius:17px!important;background:#fff!important;box-shadow:var(--gtn-shadow)!important}
+main>.panel h2{color:var(--gtn-ink)!important;font:800 19px/1.35 Manrope,Inter,sans-serif!important;letter-spacing:-.35px!important}
+main>.panel>p.muted{color:var(--gtn-muted)!important;font-size:13px!important;line-height:1.65!important}
+main input,main select,main textarea{min-height:43px!important;border:1px solid #dce4ef!important;border-radius:10px!important;background:#fff!important;color:var(--gtn-ink)!important;padding:10px 13px!important;font:500 13px Inter,system-ui,sans-serif!important;box-shadow:none!important}
+main input:focus,main select:focus,main textarea:focus{outline:0!important;border-color:#7da5f3!important;box-shadow:0 0 0 4px rgba(40,100,220,.10)!important}
+main button{min-height:39px!important;border-radius:10px!important;background:var(--gtn-blue)!important;border:1px solid var(--gtn-blue)!important;color:#fff!important;padding:9px 14px!important;font-size:12px!important;font-weight:750!important;box-shadow:0 5px 12px rgba(40,100,220,.12)!important}
+main button:hover{background:var(--gtn-blue-dark)!important}
+main button.refresh{background:#f1f5fb!important;color:#34445b!important;border:1px solid var(--gtn-line)!important;box-shadow:none!important}
+main button.reject{background:#fff0ee!important;color:#b5473c!important;border:1px solid #f5d7d3!important;box-shadow:none!important}
+main .table-wrap{border:1px solid var(--gtn-line)!important;border-radius:12px!important;box-shadow:0 4px 14px rgba(24,48,86,.025)!important}
+main table{border-collapse:separate!important;border-spacing:0!important}
+main th{background:#f4f7fc!important;color:#53647b!important;font-size:11px!important;font-weight:800!important;letter-spacing:.035em!important;text-transform:uppercase!important;white-space:nowrap}
+main td{color:#34445b!important;font-size:12px!important;line-height:1.55!important;vertical-align:middle!important}
+main th,main td{padding:13px 14px!important;border-bottom:1px solid #edf1f7!important}
+main tr:last-child td{border-bottom:0!important}
+main tr:hover td{background:#fbfcff!important}
+main .pill{background:#eaf2ff!important;color:#2458b9!important;border-radius:999px!important}
+main .pill.pending{background:#fff6df!important;color:#946b11!important}
+main .pill.rejected{background:#fff0ee!important;color:#b5473c!important}
+main .empty{padding:23px!important;border:1px dashed #d8e1ee!important;border-radius:12px!important;background:#f8faff!important;color:var(--gtn-muted)!important}
+main .user-detail-modal,main .detail-modal{border:1px solid var(--gtn-line)!important;border-radius:18px!important;box-shadow:0 24px 70px rgba(18,36,62,.22)!important}
+main .user-detail-kicker,main .detail-kicker{color:var(--gtn-blue)!important}
+main .user-detail-field,main .detail-field{border:1px solid var(--gtn-line)!important;border-radius:12px!important;background:#fbfcff!important}
+main .actions{gap:7px!important;flex-wrap:wrap!important}
+main .small{color:var(--gtn-muted)!important}
+@media(max-width:850px){body>header{height:auto!important;min-height:68px!important;padding:10px 16px!important}body>header .gtn-brand img{max-width:155px!important;max-height:42px!important}main{width:calc(100% - 28px)!important;margin:20px auto 48px!important}main>.stats{grid-template-columns:repeat(2,minmax(0,1fr))!important}main>.tabs{flex-wrap:nowrap!important;overflow-x:auto!important;white-space:nowrap!important;scrollbar-width:thin!important}main>.tabs button{flex:0 0 auto!important}}
+@media(max-width:620px){main{width:calc(100% - 22px)!important;margin:15px auto 38px!important}main>.heading{align-items:flex-start!important;flex-direction:column!important;min-height:145px!important;padding:23px 20px!important;border-radius:17px!important}main>.heading h1{font-size:27px!important}main>.stats{gap:9px!important}main>.stats .stat{min-height:100px!important;padding:14px 12px!important;border-radius:13px!important}main>.stats .stat span{font-size:11px!important}main>.stats .stat strong{font-size:25px!important}main>.panel{padding:17px!important;margin-bottom:14px!important;border-radius:14px!important}main .user-tools,main .product-tools,main .application-tools{grid-template-columns:1fr!important}main .table-wrap{overflow-x:auto!important;-webkit-overflow-scrolling:touch!important}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+</style>
 </head>
 <body>
 <header><a class="gtn-brand" href="./index.html" aria-label="Garantie.tn - Accueil"><img src="https://raw.githubusercontent.com/opamarwen360-beep/garantie.tn/main/Garantie.tn___Logo_concept_2-removebg-preview.png" alt="Garantie.tn"></a><nav class="gtn-nav-new" aria-label="Navigation principale"><a href="./dashboard.html">Tableau de bord</a><a href="./espace-client.html">Espace client</a><a href="./index.html#services">Services</a></nav><button id="logout" type="button">Déconnexion</button></header>
