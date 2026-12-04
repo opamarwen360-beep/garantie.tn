@@ -168,6 +168,119 @@ body>header .gtn-menu-toggle{display:none!important}
  body>header nav#gtn-mobile-menu a:hover{background:rgba(140,224,187,.12)!important;color:#8ce0bb!important}
 }
 </style>
+
+<style id="gtn-client-redesign-2026">
+:root{
+ --client-ink:#14243b;--client-muted:#68788e;--client-blue:#2864dc;
+ --client-blue-dark:#1949ad;--client-soft:#edf3ff;--client-line:#e5ebf4;
+ --client-bg:#f4f7fc;--client-card:#fff;--client-shadow:0 12px 34px rgba(24,48,86,.07);
+}
+html{scroll-behavior:smooth}
+body{background:var(--client-bg)!important;color:var(--client-ink)!important;font-family:Inter,"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif!important}
+body>header{
+ height:76px!important;min-height:76px!important;padding:0 clamp(16px,4vw,64px)!important;
+ background:rgba(255,255,255,.96)!important;border-bottom:1px solid var(--client-line)!important;
+ box-shadow:0 4px 18px rgba(20,36,59,.045)!important;backdrop-filter:blur(14px)
+}
+body>header .gtn-brand img{width:auto!important;max-width:190px!important;max-height:48px!important;object-fit:contain}
+body>header .gtn-nav-new{gap:7px!important}
+body>header .gtn-nav-new a{padding:10px 13px!important;border-radius:10px!important;color:#52627a!important;font-size:13px!important;font-weight:700!important;text-decoration:none!important}
+body>header .gtn-nav-new a:hover,body>header .gtn-nav-new a[href*="espace-client"]{background:var(--client-soft)!important;color:var(--client-blue)!important}
+body>header button,body>header #logout{border-radius:11px!important;min-height:42px!important;padding:0 16px!important;background:var(--client-ink)!important;border:1px solid var(--client-ink)!important;color:#fff!important;box-shadow:none!important}
+body>header #notification-toggle{background:#f1f5fb!important;color:var(--client-ink)!important;border:1px solid var(--client-line)!important}
+main{
+ width:min(1180px,calc(100% - 40px))!important;margin:30px auto 72px!important;padding:0!important;
+ display:flex!important;flex-direction:column!important;gap:0!important
+}
+main>.welcome{
+ order:0!important;position:relative;overflow:hidden;isolation:isolate;
+ display:flex!important;justify-content:space-between!important;align-items:center!important;gap:22px!important;
+ min-height:174px!important;padding:34px 38px!important;margin:0 0 24px!important;
+ border:1px solid #203b61!important;border-radius:22px!important;
+ background:linear-gradient(115deg,#142b4b 0%,#1c477c 58%,#2864dc 100%)!important;
+ box-shadow:0 18px 38px rgba(24,64,128,.16)!important
+}
+main>.welcome:after{content:"";position:absolute;z-index:-1;width:310px;height:310px;right:-72px;top:-170px;border:1px solid rgba(255,255,255,.16);border-radius:50%;box-shadow:0 0 0 34px rgba(255,255,255,.045),0 0 0 72px rgba(255,255,255,.035)}
+main>.welcome h1{margin:0 0 8px!important;color:#fff!important;font-size:clamp(27px,3.5vw,37px)!important;letter-spacing:-1.1px!important}
+main>.welcome .muted{color:#d3e1f7!important;margin:0!important;font-size:14px!important}
+main>.welcome .btn{background:#fff!important;color:#1b4eaa!important;border:0!important;border-radius:11px!important;padding:12px 19px!important;box-shadow:none!important}
+main>#store-invitations-panel{order:1!important}
+main>.stats{order:2!important}
+main>section:nth-of-type(6){order:3!important}
+main>section:nth-of-type(7){order:4!important}
+main>section:nth-of-type(8){order:5!important}
+main>section:nth-of-type(10){order:6!important}
+main>section:nth-of-type(9){order:7!important}
+main>section:nth-of-type(3){order:8!important}
+main>section:nth-of-type(4){order:9!important}
+main>.stats{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:16px!important;margin:0 0 24px!important}
+main>.stats .stat{
+ position:relative;overflow:hidden;min-height:122px!important;padding:22px 24px!important;
+ border:1px solid var(--client-line)!important;border-radius:17px!important;background:#fff!important;
+ box-shadow:var(--client-shadow)!important
+}
+main>.stats .stat:after{content:"";position:absolute;right:-24px;bottom:-38px;width:105px;height:105px;border-radius:50%;background:var(--client-soft)}
+main>.stats .stat .muted{position:relative;z-index:1;color:var(--client-muted)!important;font-size:13px!important;font-weight:700!important}
+main>.stats .stat strong{position:relative;z-index:1;display:block;margin-top:8px!important;color:var(--client-blue)!important;font:800 32px/1.1 Manrope,Inter,sans-serif!important}
+main>.panel{
+ margin:0 0 20px!important;padding:25px!important;border:1px solid var(--client-line)!important;
+ border-radius:18px!important;background:var(--client-card)!important;box-shadow:var(--client-shadow)!important
+}
+main>.panel h2{display:flex;align-items:center;gap:10px;margin:0 0 9px!important;color:var(--client-ink)!important;font:800 19px/1.3 Manrope,Inter,sans-serif!important;letter-spacing:-.4px!important}
+main>.panel h2:before{content:"";display:block;width:4px;height:21px;border-radius:8px;background:var(--client-blue)}
+main>.panel>.muted{margin:0 0 16px!important;color:var(--client-muted)!important;font-size:13px!important;line-height:1.65!important}
+main .client-tools{grid-template-columns:minmax(220px,1fr) 220px auto!important;gap:10px!important;margin:18px 0!important}
+main input,main select,main textarea{min-height:46px!important;border:1px solid #dce4ef!important;border-radius:11px!important;background:#fff!important;color:var(--client-ink)!important;padding:12px 14px!important;font:500 14px Inter,system-ui,sans-serif!important;box-shadow:none!important}
+main input:focus,main select:focus,main textarea:focus{outline:0!important;border-color:#7da5f3!important;box-shadow:0 0 0 4px rgba(40,100,220,.10)!important}
+main label{color:#34445b!important;font-size:13px!important;font-weight:700!important}
+main button,main .btn{min-height:43px!important;border-radius:11px!important;background:var(--client-blue)!important;border:1px solid var(--client-blue)!important;color:#fff!important;padding:11px 17px!important;font-size:13px!important;font-weight:750!important;box-shadow:0 5px 12px rgba(40,100,220,.14)!important}
+main button:hover,main .btn:hover{background:var(--client-blue-dark)!important;transform:translateY(-1px)}
+main button.secondary,main .secondary{background:#f1f5fb!important;color:#34445b!important;border:1px solid var(--client-line)!important;box-shadow:none!important}
+main .warranty{margin:12px 0!important;padding:19px!important;border:1px solid var(--client-line)!important;border-radius:14px!important;background:#fff!important;box-shadow:0 5px 18px rgba(24,48,86,.035)!important;grid-template-columns:minmax(0,1fr) auto!important}
+main .warranty h3{color:var(--client-ink)!important;font-size:16px!important;font-weight:800!important}
+main .warranty-meta span{background:#f5f7fb!important;border:1px solid #edf1f7!important;border-radius:9px!important;color:var(--client-muted)!important}
+main .warranty-meta strong{color:var(--client-ink)!important}
+main .warranty .warranty-number{color:var(--client-blue)!important}
+main .pill{background:#eaf2ff!important;color:#2458b9!important;border-radius:999px!important}
+main .pill.expired{background:#fff0ee!important;color:#b5473c!important}
+main .pill.claimed{background:#fff6df!important;color:#946b11!important}
+main .invoice{padding:15px 2px!important;border-top:1px solid var(--client-line)!important}
+main .empty{padding:24px!important;border:1px dashed #d8e1ee!important;border-radius:13px!important;background:#f8faff!important;color:var(--client-muted)!important;font-size:13px!important}
+main #client-qr{min-height:210px!important;margin:16px 0!important;border:1px dashed #d9e3f2!important;border-radius:15px!important;background:#f8faff!important}
+main #client-photo-preview{border:4px solid #edf3ff!important;box-shadow:0 4px 14px rgba(20,36,59,.1)!important}
+main form{gap:11px!important}
+main #profile-message,main #message{font-size:13px!important;font-weight:650!important}
+#notification-panel{width:min(1180px,calc(100% - 40px))!important;margin:16px auto!important;padding:22px!important;border:1px solid var(--client-line)!important;border-radius:17px!important;box-shadow:var(--client-shadow)!important}
+@media(max-width:850px){
+ body>header{height:auto!important;min-height:68px!important;padding:10px 16px!important}
+ body>header .gtn-brand img{max-width:155px!important;max-height:42px!important}
+ body>header .gtn-nav-new{display:none!important}
+ main{width:calc(100% - 28px)!important;margin:20px auto 48px!important}
+ main>.welcome{min-height:155px!important;padding:25px 23px!important;border-radius:18px!important}
+ main>.stats{gap:11px!important}
+ main>.stats .stat{padding:18px!important}
+ main>.panel{padding:20px!important}
+}
+@media(max-width:620px){
+ main{width:calc(100% - 22px)!important;margin:15px auto 38px!important}
+ main>.welcome{align-items:flex-start!important;flex-direction:column!important;gap:17px!important;padding:24px 20px!important;margin-bottom:16px!important}
+ main>.welcome h1{font-size:27px!important}
+ main>.stats{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:8px!important;margin-bottom:16px!important}
+ main>.stats .stat{min-height:100px!important;padding:13px 10px!important;border-radius:13px!important}
+ main>.stats .stat .muted{font-size:11px!important;line-height:1.35!important}
+ main>.stats .stat strong{font-size:25px!important}
+ main>.panel{padding:17px!important;margin-bottom:14px!important;border-radius:15px!important}
+ main>.panel h2{font-size:17px!important}
+ main .client-tools{grid-template-columns:1fr!important}
+ main .warranty{grid-template-columns:1fr!important;padding:15px!important}
+ main .warranty-meta{grid-template-columns:1fr 1fr!important}
+ main .warranty-top{flex-direction:column!important}
+ main .invoice{align-items:flex-start!important;flex-direction:column!important}
+ #notification-panel{width:calc(100% - 22px)!important;padding:16px!important}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+</style>
+
 </head>
 <body>
 <header><a class="gtn-brand" href="./index.html" aria-label="Garantie.tn - Accueil"><img src="https://raw.githubusercontent.com/opamarwen360-beep/garantie.tn/main/Garantie.tn___Logo_concept_2-removebg-preview.png" alt="Garantie.tn"></a><nav class="gtn-nav-new" aria-label="Navigation principale"><a href="./dashboard.html">Tableau de bord</a><a href="./espace-client.html">Espace client</a><a href="./index.html#services">Services</a></nav><button type="button" id="notification-toggle" class="secondary" aria-expanded="false">Notifications <span id="notification-unread" class="pill">0</span></button><button id="logout" type="button">Déconnexion</button></header>
